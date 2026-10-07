@@ -65,6 +65,7 @@ https://github.com/guptarohit/asciigraph
 
 ### gaf
 [https://github.com/Xx0w0wxX/gaf](https://github.com/zyona3/gaf)
+https://github.com/kiwamizamurai/gaf
 ```
     python :  █████████████████████▎
         go :  ██████
