@@ -151,7 +151,17 @@ https://textart.io/sequence
 brew install boxes
 boxes -l
 ```
+
 * https://github.com/sarnobat/plaintext_tools_expo/blob/main/boxes.md
+
+```
+#  ___________
+# /\          \
+# \_| Aliases |
+#   |         |
+#   |   ______|_
+#    \_/________/
+```
 
 #### as-tree
 https://github.com/jez/as-tree
